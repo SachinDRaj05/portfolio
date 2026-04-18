@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Sachin D Raj — ISE Student at VVCE Mysuru. Quick learner with a strong foundation in programming and teamwork."/>
+  <title>Sachin D Raj | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-bubbles" id="cursorBubbles"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">S<span>.</span>Raj</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+        <li><a href="resume.pdf" class="nav-resume" download>Resume ↓</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+    </div>
+    <div class="hero-content reveal">
+      <span class="hero-badge">👋 Hi there, I'm</span>
+      <h1 class="hero-name">Sachin <span>D Raj</span></h1>
+      <p class="hero-role">ISE Student &amp; <span id="typewriter"></span><span class="cursor-blink">|</span></p>
+      <p class="hero-tagline">"Quick learner with a strong foundation in programming and teamwork."</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View My Work →</a>
+        <a href="#contact"  class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/SachinDRaj05" target="_blank" class="social-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/sachin-d-raj-1a486632a" target="_blank" class="social-pill">LinkedIn</a>
+        <a href="mailto:sachindraj823@gmail.com" class="social-pill">Email</a>
+      </div>
+    </div>
+    <div class="hero-deco">
+      <div class="deco-card dc1"><span>8.9</span><small>GPA</small></div>
+      <div class="deco-card dc2"><span>1</span><small>Project</small></div>
+      <div class="deco-card dc3"><span>ISE</span><small>Branch</small></div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-sec" id="about">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">About Me</span>
+        <h2>Who I <span>Am</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Sachin D Raj</strong>, a first-year Information Science &amp; Engineering student at <strong>Vidyavardhaka College of Engineering</strong>, Mysuru. I'm driven by curiosity and a passion for building things that matter.</p>
+          <p>Whether it's crafting dynamic web experiences, exploring Machine Learning concepts, or experimenting with IoT hardware, I love bridging ideas with implementation. I thrive in collaborative environments and bring both technical skill and creative thinking to every project.</p>
+          <div class="about-facts">
+            <div class="fact"><strong>📍</strong><span>Mysuru, Karnataka</span></div>
+            <div class="fact"><strong>🎓</strong><span>B.E. — 2024–2028</span></div>
+            <div class="fact"><strong>📧</strong><span>sachindraj823@gmail.com</span></div>
+            <div class="fact"><strong>⭐</strong><span>GPA: 8.9 / 10</span></div>
+          </div>
+          <a href="resume.pdf" class="btn-primary" download>Download Resume ↓</a>
+        </div>
+        <div class="about-visual reveal">
+          <div class="av-box">
+            <div class="av-inner">
+              <span class="av-initial">S</span>
+              <div class="av-ring r1"></div>
+              <div class="av-ring r2"></div>
+              <div class="av-tag t1">Python 🐍</div>
+              <div class="av-tag t2">React ⚛</div>
+              <div class="av-tag t3">ML 🤖</div>
+              <div class="av-tag t4">IoT 📡</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section edu-sec" id="education">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">Education</span>
+        <h2>Academic <span>Journey</span></h2>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-body">
+          <span class="edu-badge">Current</span>
+          <h3>Bachelor of Engineering</h3>
+          <p class="edu-field">Information Science &amp; Engineering (ISE)</p>
+          <p class="edu-college">Vidyavardhaka College of Engineering<br/><small>Gokulam 3rd Stage, Mysuru, Karnataka</small></p>
+          <div class="edu-meta">
+            <span class="edu-pill">📅 2024 – 2028</span>
+            <span class="edu-pill gpa">⭐ GPA: 8.9 / 10</span>
+          </div>
+        </div>
+        <div class="edu-gpa-ring">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#gpag)" stroke-width="10"
+              stroke-dasharray="314" stroke-dashoffset="45" stroke-linecap="round" transform="rotate(-90 60 60)"/>
+            <defs>
+              <linearGradient id="gpag" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FF6B00"/>
+                <stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="gpa-label">8.9<small>/10</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-sec" id="skills">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">Skills</span>
+        <h2>What I <span>Know</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-cat reveal" style="--d:0s">
+          <div class="sc-icon">💻</div>
+          <h4>Programming</h4>
+          <div class="tag-cloud">
+            <span class="stag">Python</span><span class="stag">Java</span>
+            <span class="stag">C++</span><span class="stag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.1s">
+          <div class="sc-icon">🌐</div>
+          <h4>Web</h4>
+          <div class="tag-cloud">
+            <span class="stag">HTML/CSS</span><span class="stag">React</span><span class="stag">Node.js</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.2s">
+          <div class="sc-icon">🗄</div>
+          <h4>Databases</h4>
+          <div class="tag-cloud">
+            <span class="stag">SQL</span><span class="stag">MySQL</span><span class="stag">MongoDB</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.3s">
+          <div class="sc-icon">🛠</div>
+          <h4>Tools</h4>
+          <div class="tag-cloud">
+            <span class="stag">GitHub</span><span class="stag">VS Code</span><span class="stag">AWS</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.4s">
+          <div class="sc-icon">🤖</div>
+          <h4>AI / ML</h4>
+          <div class="tag-cloud">
+            <span class="stag">Machine Learning</span><span class="stag">Computer Vision</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.5s">
+          <div class="sc-icon">📡</div>
+          <h4>IoT</h4>
+          <div class="tag-cloud">
+            <span class="stag">Arduino</span><span class="stag">ESP32</span>
+          </div>
+        </div>
+        <div class="skill-cat reveal" style="--d:.6s">
+          <div class="sc-icon">🤝</div>
+          <h4>Soft Skills</h4>
+          <div class="tag-cloud">
+            <span class="stag">Communication</span><span class="stag">Problem Solving</span><span class="stag">Teamwork</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section proj-sec" id="projects">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">Projects</span>
+        <h2>What I've <span>Built</span></h2>
+      </div>
+      <div class="proj-grid">
+        <div class="proj-card reveal">
+          <div class="proj-top">
+            <div class="proj-cat-badge web">Web</div>
+            <div class="proj-status done">✅ Completed</div>
+          </div>
+          <h3 class="proj-name">Wanderlust Adventure Website</h3>
+          <p class="proj-short">A passion-driven journey of exploring new places, cultures, and experiences beyond the ordinary.</p>
+          <p class="proj-detail">Wonderland's Adventure is an immersive project that captures the spirit of exploration, creativity, and thrilling experiences inspired by a fantasy world. It showcases unique journeys, engaging visuals, and storytelling elements that bring imaginative adventures to life.</p>
+          <div class="proj-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="proj-actions">
+            <span class="proj-btn disabled">No GitHub</span>
+            <span class="proj-btn disabled">No Demo</span>
+          </div>
+        </div>
+
+        <!-- placeholder "more coming" card -->
+        <div class="proj-card coming reveal">
+          <div class="coming-inner">
+            <span class="coming-icon">🚧</span>
+            <h3>More Projects Coming</h3>
+            <p>Currently building something awesome. Stay tuned!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section ach-sec" id="achievements">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">Achievements</span>
+        <h2>My <span>Milestones</span></h2>
+      </div>
+      <div class="ach-grid">
+        <div class="ach-card reveal">
+          <div class="ach-icon">🏆</div>
+          <h4>Hackathons</h4>
+          <p>No hackathon experience yet — actively looking for opportunities to compete and collaborate.</p>
+        </div>
+        <div class="ach-card reveal">
+          <div class="ach-icon">📜</div>
+          <h4>Certifications</h4>
+          <p>Currently pursuing certifications in cloud computing and AI/ML fundamentals.</p>
+        </div>
+        <div class="ach-card reveal">
+          <div class="ach-icon">👑</div>
+          <h4>Leadership</h4>
+          <p>Building leadership skills through collaborative projects and college activities.</p>
+        </div>
+        <div class="ach-card reveal">
+          <div class="ach-icon">💼</div>
+          <h4>Internships</h4>
+          <p>Open to internship opportunities in web development, AI/ML, and IoT domains.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-sec" id="contact">
+    <div class="container">
+      <div class="sec-header reveal">
+        <span class="sec-tag">Contact</span>
+        <h2>Let's <span>Connect</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>I'm always open to new opportunities, collaborations, or just a friendly chat. Drop me a message!</p>
+          <div class="cinfo-item"><span>📧</span><a href="mailto:sachindraj823@gmail.com">sachindraj823@gmail.com</a></div>
+          <div class="cinfo-item"><span>📍</span><span>Mysuru, Karnataka</span></div>
+          <div class="cinfo-item"><span>💼</span><a href="https://www.linkedin.com/in/sachin-d-raj-1a486632a" target="_blank">LinkedIn Profile</a></div>
+          <div class="cinfo-item"><span>🐙</span><a href="https://github.com/SachinDRaj05" target="_blank">GitHub Profile</a></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" name="name" placeholder="John Doe" required/>
+          </div>
+          <div class="form-group">
+            <label for="femail">Your Email</label>
+            <input type="email" id="femail" name="email" placeholder="john@example.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" rows="5" placeholder="Write your message here…" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full" id="formSubmit">Send Message →</button>
+          <p class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">S<span>.</span>Raj</span>
+        <p>© 2024 Sachin D Raj. Crafted with ❤ and lots of ☕</p>
+        <div class="footer-links">
+          <a href="https://github.com/SachinDRaj05" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/sachin-d-raj-1a486632a" target="_blank">LinkedIn</a>
+          <a href="mailto:sachindraj823@gmail.com">Email</a>
+          <a href="resume.pdf" download>Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
